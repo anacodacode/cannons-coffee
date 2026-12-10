@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiry</title>
+</head>
+
+<body>
+    <h1>Inquiry</h1>
+
+    <form id="inquiryForm">
+        <label for="name">Name</label>
+        <input type="text" id="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+
+        <label for="phone">Phone number</label>
+        <input type="text" id="phone">
+
+        <label for="comments">Comments</label>
+        <textarea id="comments"></textarea>
+
+        <label for="flavor">Favorite coffee flavor</label>
+        <select id="flavor">
+            <option value="vanilla">Vanilla</option>
+            <option value="hazelnut">Hazelnut</option>
+            <option value="caramel">Caramel</option>
+        </select>
+
+        <p>Are you interested in:</p>
+        <input type="radio" id="buying" name="interest" value="buying coffee" checked>
+        <label for="buying">Buying coffee</label>
+        <input type="radio" id="employment" name="interest" value="seeking employment">
+        <label for="employment">Seeking employment</label>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="thankYou"></p>
+
+    <script src="/js/custom-inquiry.js"></script>
+</body>
+</html>
